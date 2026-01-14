@@ -51,13 +51,11 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 GET /items/{item_id}
 
 sql
-Copy code
 
 First request:
 { "source": "db", "data": { "id": 1, "name": "Redis Book" } }
 
 yaml
-Copy code
 
 Subsequent request:
 { "source": "cache", "data": { "id": 1, "name": "Redis Book" } }
